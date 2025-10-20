@@ -1,0 +1,10 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+llama-cpp-2 = { workspace = true }
+async-trait = { workspace = true }
+snafu = { workspace = true }
+tracing = { workspace = true }
